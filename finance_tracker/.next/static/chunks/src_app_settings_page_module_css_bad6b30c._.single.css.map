@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/app/settings/page.module.css"],"sourcesContent":[".container {\r\n    display: flex;\r\n    justify-content: center;\r\n    \r\n    width: 100vw;\r\n    height: 100vh;\r\n   \r\n    margin-top: 3rem;\r\n}\r\n\r\n\r\n.contentContainer {\r\n    background-color: var(--white);\r\n    width: 70vw;\r\n    padding: 1rem 2rem;\r\n}\r\n\r\n.section {\r\n    padding-bottom: 1rem;\r\n    border-bottom: solid 2px var(--secondary-color);\r\n}\r\n\r\n.middleSection {\r\n    margin-top: 1rem;\r\n    padding-bottom: 1rem;\r\n    border-bottom: solid 2px var(--secondary-color);\r\n}\r\n\r\n\r\n.account {\r\n    display: flex;\r\n    justify-content: space-between;\r\n}\r\n\r\n.inputFieldWidth {\r\n    width: 45%;\r\n}\r\n\r\n\r\n\r\n.button {\r\n    margin-top: 1rem;\r\n    display: flex;\r\n    justify-content: end;\r\n}\r\n\r\n.buttonsContainer {\r\n    margin-top: 1rem;\r\n    display: flex;\r\n    justify-content: space-between;\r\n}"],"names":[],"mappings":"AAAA;;;;;;;;AAWA;;;;;;AAMA;;;;;AAKA;;;;;;AAOA;;;;;AAKA;;;;AAMA;;;;;;AAMA"}}]
+}

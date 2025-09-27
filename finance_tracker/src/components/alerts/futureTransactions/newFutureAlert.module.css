@@ -1,0 +1,40 @@
+/* 1. The Overlay Container */
+.overlayContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%; 
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  
+  backdrop-filter: blur(5px); 
+  background-color: rgba(0, 0, 0, 0.3); 
+}
+
+
+.modalContent {
+  background-color: var(--secondary-color);
+  width: 50vw;
+  padding: 1rem;
+  border-radius: 6px; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); 
+}
+
+.margin {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.buttonsPosition {
+  display: flex;
+  justify-content: right;
+  flex-wrap: wrap;
+}
+
+.buttons {
+  margin: 0.3rem 0.3rem;
+  width: 220px;
+
+}

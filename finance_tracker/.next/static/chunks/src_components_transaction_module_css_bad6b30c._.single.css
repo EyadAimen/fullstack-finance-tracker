@@ -1,0 +1,59 @@
+/* [project]/src/components/transaction.module.css [app-client] (css) */
+.transaction-module__r92wuW__transaction {
+  text-align: center;
+  border-bottom: 2px solid var(--secondary-color);
+  cursor: pointer;
+  height: 2rem;
+  transition: all .3s;
+}
+
+.transaction-module__r92wuW__transaction:hover {
+  background-color: var(--primary-color-light);
+}
+
+.transaction-module__r92wuW__head {
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.transaction-module__r92wuW__date {
+  color: var(--text-color-light);
+}
+
+.transaction-module__r92wuW__description {
+  color: var(--text-color);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 0;
+  overflow: hidden;
+}
+
+.transaction-module__r92wuW__category {
+  color: var(--text-color-light);
+}
+
+.transaction-module__r92wuW__amountNegative {
+  color: #ff3b3b;
+}
+
+.transaction-module__r92wuW__amountPositive {
+  color: #22c55e;
+}
+
+.transaction-module__r92wuW__completed {
+  width: 100px;
+  color: var(--green);
+  background-color: var(--green-background);
+  border-radius: 6px;
+  padding: .2rem;
+}
+
+.transaction-module__r92wuW__pending {
+  width: 100px;
+  color: var(--yellow);
+  background-color: var(--yellow-background);
+  border-radius: 6px;
+  padding: .2rem;
+}
+
+/*# sourceMappingURL=src_components_transaction_module_css_bad6b30c._.single.css.map*/

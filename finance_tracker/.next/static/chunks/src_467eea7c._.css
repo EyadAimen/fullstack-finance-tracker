@@ -1,0 +1,140 @@
+/* [project]/src/components/navbar.module.css [app-client] (css) */
+.navbar-module__cEd8zG__header {
+  height: 10hw;
+  background-color: var(--white);
+  color: var(--text-color);
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  display: flex;
+}
+
+.navbar-module__cEd8zG__image {
+  width: 50px;
+  height: 50px;
+}
+
+.navbar-module__cEd8zG__navbar {
+  list-style: none;
+  display: flex;
+}
+
+.navbar-module__cEd8zG__li {
+  border-bottom: 2px solid rgba(0, 0, 0, 0);
+  justify-content: center;
+  align-items: center;
+  width: 90px;
+  height: 50px;
+  transition: all .3s;
+  display: flex;
+}
+
+.navbar-module__cEd8zG__li:hover {
+  background-color: var(--primary-color);
+}
+
+.navbar-module__cEd8zG__icon {
+  cursor: pointer;
+}
+
+.navbar-module__cEd8zG__focused {
+  border-bottom: solid 2px var(--primary-color);
+  justify-content: center;
+  align-items: center;
+  width: 90px;
+  height: 50px;
+  transition: all .3s;
+  display: flex;
+}
+
+.navbar-module__cEd8zG__focused:hover {
+  background-color: var(--primary-color);
+}
+
+/* [project]/src/app/settings/page.module.css [app-client] (css) */
+.page-module__C3yneq__container {
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  margin-top: 3rem;
+  display: flex;
+}
+
+.page-module__C3yneq__contentContainer {
+  background-color: var(--white);
+  width: 70vw;
+  padding: 1rem 2rem;
+}
+
+.page-module__C3yneq__section {
+  border-bottom: solid 2px var(--secondary-color);
+  padding-bottom: 1rem;
+}
+
+.page-module__C3yneq__middleSection {
+  border-bottom: solid 2px var(--secondary-color);
+  margin-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.page-module__C3yneq__account {
+  justify-content: space-between;
+  display: flex;
+}
+
+.page-module__C3yneq__inputFieldWidth {
+  width: 45%;
+}
+
+.page-module__C3yneq__button {
+  justify-content: end;
+  margin-top: 1rem;
+  display: flex;
+}
+
+.page-module__C3yneq__buttonsContainer {
+  justify-content: space-between;
+  margin-top: 1rem;
+  display: flex;
+}
+
+/* [project]/src/components/alerts/newAlert.module.css [app-client] (css) */
+.newAlert-module__CnOf-q__overlayContainer {
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  background-color: rgba(0, 0, 0, .3);
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.newAlert-module__CnOf-q__modalContent {
+  background-color: var(--secondary-color);
+  border-radius: 6px;
+  width: 50vw;
+  padding: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .2);
+}
+
+.newAlert-module__CnOf-q__margin {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.newAlert-module__CnOf-q__buttonsPosition {
+  flex-wrap: wrap;
+  justify-content: right;
+  display: flex;
+}
+
+.newAlert-module__CnOf-q__buttons {
+  width: 220px;
+  margin: .3rem;
+}
+
+/*# sourceMappingURL=src_467eea7c._.css.map*/

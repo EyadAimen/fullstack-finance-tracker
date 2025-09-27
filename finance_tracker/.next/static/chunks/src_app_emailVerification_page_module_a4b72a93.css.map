@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/fullstack-projects/Finance%20tracker/finance_tracker/src/app/emailVerification/page.module.css"],"sourcesContent":[".container {\r\n    height: 100vh;\r\n    width: 100vw;\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: center;\r\n}\r\n\r\n.verificationContainer {\r\n    background-color: var(--white);\r\n    border-radius: 6px;\r\n    padding: 0rem 3rem;\r\n    display: flex;\r\n    flex-direction: column;\r\n    justify-content: center;\r\n    align-items: center;\r\n    min-height: 30vh;\r\n}\r\n\r\n\r\n"],"names":[],"mappings":"AAAA;;;;;;;;AAQA","debugId":null}}]
+}

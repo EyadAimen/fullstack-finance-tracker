@@ -1,0 +1,409 @@
+(globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push([typeof document === "object" ? document.currentScript : undefined,
+"[project]/src/app/emailVerification/page.module.css [app-client] (css module)", ((__turbopack_context__) => {
+
+__turbopack_context__.v({
+  "container": "page-module__rIf5bq__container",
+  "link": "page-module__rIf5bq__link",
+  "verificationContainer": "page-module__rIf5bq__verificationContainer",
+});
+}),
+"[project]/src/components/formComponents/button.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+;
+function Button(param) {
+    let { name, onClick, isDelete } = param;
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: !isDelete ? "button" : "delete-button",
+        onClick: onClick,
+        children: name
+    }, void 0, false, {
+        fileName: "[project]/src/components/formComponents/button.tsx",
+        lineNumber: 11,
+        columnNumber: 9
+    }, this);
+}
+_c = Button;
+const __TURBOPACK__default__export__ = Button;
+var _c;
+__turbopack_context__.k.register(_c, "Button");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/components/formComponents/codeVerificationComponent.module.css [app-client] (css module)", ((__turbopack_context__) => {
+
+__turbopack_context__.v({
+});
+}),
+"[project]/src/components/formComponents/codeVerificationComponent.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+// VerificationCodeInput.tsx
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$formComponents$2f$codeVerificationComponent$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/src/components/formComponents/codeVerificationComponent.module.css [app-client] (css module)");
+;
+var _s = __turbopack_context__.k.signature();
+;
+;
+const VerificationCodeInput = (param)=>{
+    let { value, setValue, label = "", disabled = false, length = 6 } = param;
+    _s();
+    const [values, setValues] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(Array(length).fill(''));
+    const inputRefs = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(Array(length).fill(null));
+    // Update internal state when external value changes
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "VerificationCodeInput.useEffect": ()=>{
+            if (value.length <= length) {
+                const newValues = Array(length).fill('');
+                for(let i = 0; i < value.length; i++){
+                    newValues[i] = value[i] || '';
+                }
+                setValues(newValues);
+            }
+        }
+    }["VerificationCodeInput.useEffect"], [
+        value,
+        length
+    ]);
+    // Focus first input on mount
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "VerificationCodeInput.useEffect": ()=>{
+            if (inputRefs.current[0] && !disabled) {
+                inputRefs.current[0].focus();
+            }
+        }
+    }["VerificationCodeInput.useEffect"], [
+        disabled
+    ]);
+    // Handle input change
+    const handleChange = (index, inputValue)=>{
+        // Only allow single digit
+        if (inputValue.length > 1) return;
+        // Only allow numbers
+        if (inputValue && !/^\d$/.test(inputValue)) return;
+        const newValues = [
+            ...values
+        ];
+        newValues[index] = inputValue;
+        setValues(newValues);
+        // Update parent component
+        const code = newValues.join('');
+        setValue(code);
+        // Move to next input if current field is filled
+        if (inputValue && index < length - 1) {
+            var _inputRefs_current_;
+            (_inputRefs_current_ = inputRefs.current[index + 1]) === null || _inputRefs_current_ === void 0 ? void 0 : _inputRefs_current_.focus();
+        }
+    };
+    // Handle backspace and navigation
+    const handleKeyDown = (index, e)=>{
+        if (e.key === 'Backspace') {
+            if (!values[index] && index > 0) {
+                var // Move to previous input if current is empty
+                _inputRefs_current_;
+                (_inputRefs_current_ = inputRefs.current[index - 1]) === null || _inputRefs_current_ === void 0 ? void 0 : _inputRefs_current_.focus();
+            } else {
+                // Clear current input
+                const newValues = [
+                    ...values
+                ];
+                newValues[index] = '';
+                setValues(newValues);
+                setValue(newValues.join(''));
+            }
+        } else if (e.key === 'ArrowLeft' && index > 0) {
+            var _inputRefs_current_1;
+            (_inputRefs_current_1 = inputRefs.current[index - 1]) === null || _inputRefs_current_1 === void 0 ? void 0 : _inputRefs_current_1.focus();
+        } else if (e.key === 'ArrowRight' && index < length - 1) {
+            var _inputRefs_current_2;
+            (_inputRefs_current_2 = inputRefs.current[index + 1]) === null || _inputRefs_current_2 === void 0 ? void 0 : _inputRefs_current_2.focus();
+        }
+    };
+    // Handle paste
+    const handlePaste = (e)=>{
+        e.preventDefault();
+        const pastedData = e.clipboardData.getData('text').replace(/\D/g, '');
+        if (pastedData.length <= length) {
+            var _inputRefs_current_nextIndex;
+            const newValues = Array(length).fill('');
+            for(let i = 0; i < pastedData.length; i++){
+                newValues[i] = pastedData[i];
+            }
+            setValues(newValues);
+            setValue(newValues.join(''));
+            // Focus next empty input or last input
+            const nextIndex = Math.min(pastedData.length, length - 1);
+            (_inputRefs_current_nextIndex = inputRefs.current[nextIndex]) === null || _inputRefs_current_nextIndex === void 0 ? void 0 : _inputRefs_current_nextIndex.focus();
+        }
+    };
+    // Handle focus
+    const handleFocus = (index)=>{
+        var _inputRefs_current_index;
+        (_inputRefs_current_index = inputRefs.current[index]) === null || _inputRefs_current_index === void 0 ? void 0 : _inputRefs_current_index.select();
+    };
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$formComponents$2f$codeVerificationComponent$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].verificationCodeContainer,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$formComponents$2f$codeVerificationComponent$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].verificationCodeInputs,
+            children: values.map((val, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                    ref: (el)=>{
+                        inputRefs.current[index] = el;
+                    },
+                    type: "text",
+                    value: val,
+                    onChange: (e)=>handleChange(index, e.target.value),
+                    onKeyDown: (e)=>handleKeyDown(index, e),
+                    onPaste: handlePaste,
+                    onFocus: ()=>handleFocus(index),
+                    disabled: disabled,
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$formComponents$2f$codeVerificationComponent$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].verificationCodeInput,
+                    maxLength: 1,
+                    autoComplete: "off"
+                }, index, false, {
+                    fileName: "[project]/src/components/formComponents/codeVerificationComponent.tsx",
+                    lineNumber: 111,
+                    columnNumber: 11
+                }, ("TURBOPACK compile-time value", void 0)))
+        }, void 0, false, {
+            fileName: "[project]/src/components/formComponents/codeVerificationComponent.tsx",
+            lineNumber: 109,
+            columnNumber: 7
+        }, ("TURBOPACK compile-time value", void 0))
+    }, void 0, false, {
+        fileName: "[project]/src/components/formComponents/codeVerificationComponent.tsx",
+        lineNumber: 108,
+        columnNumber: 5
+    }, ("TURBOPACK compile-time value", void 0));
+};
+_s(VerificationCodeInput, "/Qgi+KGDDGefSL42HtVJaVIe0Bc=");
+_c = VerificationCodeInput;
+const __TURBOPACK__default__export__ = VerificationCodeInput;
+var _c;
+__turbopack_context__.k.register(_c, "VerificationCodeInput");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/app/utils/localStorage.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getUser",
+    ()=>getUser,
+    "setUser",
+    ()=>setUser
+]);
+const setUser = (key, value)=>{
+    try {
+        window.localStorage.setItem(key, JSON.stringify(value));
+    } catch (error) {
+        console.log(error);
+    }
+};
+const getUser = (key)=>{
+    try {
+        const user = window.localStorage.getItem(key);
+        return user ? JSON.parse(user) : undefined;
+    } catch (error) {
+        console.log(error);
+    }
+};
+;
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/app/utils/axios.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "api",
+    ()=>api,
+    "setAuthHeader",
+    ()=>setAuthHeader
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/axios/lib/axios.js [app-client] (ecmascript)");
+;
+const api = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].create({
+    baseURL: "http://localhost:5000/api",
+    withCredentials: true
+});
+const setAuthHeader = (accessToken)=>{
+    if (accessToken) {
+        api.defaults.headers.common['Authorization'] = "Bearer ".concat(accessToken);
+    } else {
+        delete api.defaults.headers.common['Authorization'];
+    }
+};
+;
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/app/emailVerification/page.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$emailVerification$2f$page$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/src/app/emailVerification/page.module.css [app-client] (css module)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$formComponents$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/formComponents/button.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-hot-toast/dist/index.mjs [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$formComponents$2f$codeVerificationComponent$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/formComponents/codeVerificationComponent.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$utils$2f$localStorage$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/app/utils/localStorage.ts [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$utils$2f$axios$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/app/utils/axios.ts [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+;
+;
+;
+;
+;
+function EmailVerification() {
+    _s();
+    const [code, setCode] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
+    const user = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$utils$2f$localStorage$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getUser"])("user");
+    const handleVerification = async ()=>{
+        if (!code) {
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].error("The verification code cannot be empty!");
+            return;
+        } else if (code.length < 6) {
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].error("The verification code must be exactly 6 numbers!");
+            return;
+        } else if (code !== user.verificationToken) {
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].error("The verification code is wrong!");
+            return;
+        } else {
+            try {
+                const result = await __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$utils$2f$axios$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["api"].patch("/auth/emailVerification", {
+                    id: user.id
+                });
+                (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$utils$2f$localStorage$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["setUser"])("user", {
+                    id: user.id,
+                    username: user.username,
+                    email: user.email,
+                    goal: user.spendingGoal,
+                    currency: user.currency,
+                    accessToken: user.accessToken,
+                    isVerified: true,
+                    verificationToken: user.verificationToken
+                });
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].success(result.data.message);
+            } catch (error) {
+                if ((error === null || error === void 0 ? void 0 : error.response.status) === 500) __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].error(error.data.message);
+            }
+        }
+    };
+    const handleResendCode = async ()=>{
+        try {
+            const result = await __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$utils$2f$axios$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["api"].patch("/auth/resendCode", {
+                id: user.id,
+                email: user.email
+            });
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].success(result.data.message);
+        } catch (error) {
+            if ((error === null || error === void 0 ? void 0 : error.response.status) === 500) __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].error(error.data.message);
+        }
+    };
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$emailVerification$2f$page$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].container,
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$emailVerification$2f$page$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].verificationContainer,
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                            className: "header",
+                            children: "Verifiy Your Email"
+                        }, void 0, false, {
+                            fileName: "[project]/src/app/emailVerification/page.tsx",
+                            lineNumber: 63,
+                            columnNumber: 21
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$formComponents$2f$codeVerificationComponent$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                            value: code,
+                            setValue: setCode
+                        }, void 0, false, {
+                            fileName: "[project]/src/app/emailVerification/page.tsx",
+                            lineNumber: 64,
+                            columnNumber: 21
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$formComponents$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                            name: "Verify",
+                            onClick: handleVerification
+                        }, void 0, false, {
+                            fileName: "[project]/src/app/emailVerification/page.tsx",
+                            lineNumber: 65,
+                            columnNumber: 21
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            className: "small",
+                            children: [
+                                "Didn't receive the code? ",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$emailVerification$2f$page$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].link,
+                                    onClick: handleResendCode,
+                                    children: "Resend"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/app/emailVerification/page.tsx",
+                                    lineNumber: 66,
+                                    columnNumber: 67
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/app/emailVerification/page.tsx",
+                            lineNumber: 66,
+                            columnNumber: 21
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/app/emailVerification/page.tsx",
+                    lineNumber: 62,
+                    columnNumber: 17
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/app/emailVerification/page.tsx",
+                lineNumber: 61,
+                columnNumber: 13
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$hot$2d$toast$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Toaster"], {}, void 0, false, {
+                fileName: "[project]/src/app/emailVerification/page.tsx",
+                lineNumber: 69,
+                columnNumber: 13
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/app/emailVerification/page.tsx",
+        lineNumber: 60,
+        columnNumber: 9
+    }, this);
+}
+_s(EmailVerification, "IyWYJSZmPOQ025EjfLsvo6LmHmg=");
+_c = EmailVerification;
+const __TURBOPACK__default__export__ = EmailVerification;
+var _c;
+__turbopack_context__.k.register(_c, "EmailVerification");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+]);
+
+//# sourceMappingURL=src_3c3fa894._.js.map

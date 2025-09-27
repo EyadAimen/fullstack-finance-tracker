@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/components/formComponents/codeVerificationComponent.module.css"],"sourcesContent":["/* Add these styles to your CSS file or create VerificationCodeInput.module.css */\r\n\r\n.verificationCodeContainer {\r\n  display: flex;\r\n  flex-direction: column;\r\n  margin: 1rem 0rem;\r\n}\r\n\r\n\r\n.verificationCodeInputs {\r\n  display: flex;\r\n  flex-wrap: wrap;\r\n  justify-content: center;\r\n}\r\n\r\n\r\n.verificationCodeInput {\r\n  width: 48px;\r\n  height: 48px;\r\n  text-align: center;\r\n  font-size: 1.5rem;\r\n  font-weight: 600;\r\n  border: 2px solid var(--secondary-color);\r\n  border-radius: 6px;\r\n  background-color: var(--white);\r\n  color: var(--text-color);\r\n  transition: 300ms;\r\n  outline: none;\r\n  margin: 0.5rem 0.5rem;\r\n} \r\n \r\n.verificationCodeInput:focus {\r\n  border-color: var(--primary-color);\r\n  \r\n} \r\n\r\n.verificationCodeInput:hover:not(:disabled) {\r\n  border-color: var(--text-color-light);\r\n} \r\n\r\n"],"names":[],"mappings":"AAEA;;;;;;AAOA;;;;;;AAOA;;;;;;;;;;;;;;;AAeA;;;;AAKA"}}]
+}

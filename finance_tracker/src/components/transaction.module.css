@@ -1,0 +1,61 @@
+.transaction {
+    height: 2rem;
+    text-align: center;
+    border-bottom: 2px solid var(--secondary-color);
+    transition: 300ms;
+    cursor: pointer;
+}
+
+.transaction:hover {
+    background-color: var(--primary-color-light);
+}
+
+.head {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.date {
+    color: var(--text-color-light);
+  
+}
+
+.description {
+    color: var(--text-color);
+    overflow: hidden;   
+    text-overflow: ellipsis;  /* Change from 'clip' to 'ellipsis' */
+    white-space: nowrap; 
+    max-width: 0;
+}
+
+.category {
+    color: var(--text-color-light);
+
+}
+
+.amountNegative {
+    color: #ff3b3b;
+
+}
+
+.amountPositive {
+    color: #22c55e;
+    
+}
+
+.completed {
+    
+    border-radius: 6px;
+    padding: 0.2rem;
+    width:100px;
+    color: var(--green);
+    background-color: var(--green-background);
+}
+
+.pending {
+    border-radius: 6px;
+    padding: 0.2rem;
+    width:100px;
+    color: var(--yellow);
+    background-color: var(--yellow-background);
+} 

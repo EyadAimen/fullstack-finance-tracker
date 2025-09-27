@@ -1,0 +1,40 @@
+/* Add these styles to your CSS file or create VerificationCodeInput.module.css */
+
+.verificationCodeContainer {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem 0rem;
+}
+
+
+.verificationCodeInputs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+
+.verificationCodeInput {
+  width: 48px;
+  height: 48px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border: 2px solid var(--secondary-color);
+  border-radius: 6px;
+  background-color: var(--white);
+  color: var(--text-color);
+  transition: 300ms;
+  outline: none;
+  margin: 0.5rem 0.5rem;
+} 
+ 
+.verificationCodeInput:focus {
+  border-color: var(--primary-color);
+  
+} 
+
+.verificationCodeInput:hover:not(:disabled) {
+  border-color: var(--text-color-light);
+} 
+

@@ -1,0 +1,51 @@
+.container {
+    display: flex;
+    justify-content: center;
+    
+    width: 100vw;
+    height: 100vh;
+   
+    margin-top: 3rem;
+}
+
+
+.contentContainer {
+    background-color: var(--white);
+    width: 70vw;
+    padding: 1rem 2rem;
+}
+
+.section {
+    padding-bottom: 1rem;
+    border-bottom: solid 2px var(--secondary-color);
+}
+
+.middleSection {
+    margin-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: solid 2px var(--secondary-color);
+}
+
+
+.account {
+    display: flex;
+    justify-content: space-between;
+}
+
+.inputFieldWidth {
+    width: 45%;
+}
+
+
+
+.button {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: end;
+}
+
+.buttonsContainer {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+}

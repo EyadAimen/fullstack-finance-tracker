@@ -1,0 +1,37 @@
+/* [project]/src/components/formComponents/codeVerificationComponent.module.css [app-client] (css) */
+.codeVerificationComponent-module__sZegOa__verificationCodeContainer {
+  flex-direction: column;
+  margin: 1rem 0;
+  display: flex;
+}
+
+.codeVerificationComponent-module__sZegOa__verificationCodeInputs {
+  flex-wrap: wrap;
+  justify-content: center;
+  display: flex;
+}
+
+.codeVerificationComponent-module__sZegOa__verificationCodeInput {
+  text-align: center;
+  border: 2px solid var(--secondary-color);
+  background-color: var(--white);
+  width: 48px;
+  height: 48px;
+  color: var(--text-color);
+  border-radius: 6px;
+  outline: none;
+  margin: .5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  transition: all .3s;
+}
+
+.codeVerificationComponent-module__sZegOa__verificationCodeInput:focus {
+  border-color: var(--primary-color);
+}
+
+.codeVerificationComponent-module__sZegOa__verificationCodeInput:hover:not(:disabled) {
+  border-color: var(--text-color-light);
+}
+
+/*# sourceMappingURL=src_components_formComponents_codeVerificationComponent_module_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/fullstack-projects/Finance%20tracker/finance_tracker/src/app/signup/page.module.css"],"sourcesContent":[".container {\r\n    height: 100vh;\r\n    width: 100vw;\r\n    display: flex;\r\n    /* flex-direction: column; */\r\n    justify-content: center;\r\n    align-items: center;\r\n}\r\n\r\n.form {\r\n    position: relative;\r\n    width: 90vw;\r\n    max-width: 600px;\r\n    border: 2px solid var(--secondary-color);\r\n    border-radius: 6px;\r\n    display: flex;\r\n    flex-direction: column;\r\n    justify-content: space-between;\r\n    padding: 1rem;\r\n\r\n}\r\n\r\n.center {\r\n    display: flex;\r\n    flex-direction: column;\r\n    align-items: center;\r\n}\r\n\r\n.margin {\r\n    margin-top: 1rem;\r\n    margin-bottom: 1rem;\r\n}"],"names":[],"mappings":"AAAA;;;;;;;;AASA;;;;;;;;;;;;AAaA;;;;;;AAMA","debugId":null}}]
+}

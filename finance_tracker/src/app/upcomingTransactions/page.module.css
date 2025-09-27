@@ -1,0 +1,31 @@
+.heading {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 3rem;
+}
+
+.search {
+    margin: 1rem 3rem;
+}
+
+.transactionsContainer {
+    margin: 1rem 3rem;
+}
+
+.transactions {
+    border: solid 2px var(--secondary-color);
+    border-radius: 6px;
+    width: 100%;
+    padding: 1rem;
+    border-bottom: solid 2px var(--secondary-color);
+    transition: 300ms;
+}
+
+.transactions th {
+    padding: 1rem;
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+.transactions td { 
+    padding: 0.7rem 0rem;   
+}

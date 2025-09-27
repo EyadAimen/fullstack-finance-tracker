@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/components/alerts/newAlert.module.css"],"sourcesContent":["/* 1. The Overlay Container */\r\n.overlayContainer {\r\n  position: fixed;\r\n  top: 0;\r\n  left: 0;\r\n  width: 100%;\r\n  height: 100%; \r\n  display: flex;\r\n  justify-content: center; \r\n  align-items: center; \r\n  \r\n  backdrop-filter: blur(5px); \r\n  background-color: rgba(0, 0, 0, 0.3); \r\n}\r\n\r\n\r\n.modalContent {\r\n  background-color: var(--secondary-color);\r\n  width: 50vw;\r\n  padding: 1rem;\r\n  border-radius: 6px; \r\n  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); \r\n}\r\n\r\n.margin {\r\n    margin-top: 1rem;\r\n    margin-bottom: 1rem;\r\n}\r\n\r\n.buttonsPosition {\r\n  display: flex;\r\n  justify-content: right;\r\n  flex-wrap: wrap;\r\n}\r\n\r\n.buttons {\r\n  margin: 0.3rem 0.3rem;\r\n  width: 220px;\r\n\r\n}"],"names":[],"mappings":"AACA;;;;;;;;;;;;;;AAeA;;;;;;;;AAQA;;;;;AAKA;;;;;;AAMA"}}]
+}

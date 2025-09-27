@@ -1,0 +1,21 @@
+/* [project]/src/app/emailVerification/page.module.css [app-client] (css) */
+.page-module__rIf5bq__container {
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+}
+
+.page-module__rIf5bq__verificationContainer {
+  background-color: var(--white);
+  border-radius: 6px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 30vh;
+  padding: 0 3rem;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_app_emailVerification_page_module_a4b72a93.css.map*/
