@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/fullstack-projects/Finance%20tracker/finance_tracker/src/app/page.tsx"],"sourcesContent":["\"use client\"\nimport Image from \"next/image\";\nimport styles from \"./page.module.css\";\nimport { useEffect } from \"react\";\nimport { useRouter } from \"next/navigation\";\n\n// import Signin from \"./signin/page\";\n\nexport default function App() {\n  const router = useRouter();\n  useEffect(()=> {\n    router.replace(\"./home\");\n  })\n  \n}\n"],"names":[],"mappings":";;;;AAGA;AACA;;AAJA;;;AAQe,SAAS;;IACtB,MAAM,SAAS,IAAA,kJAAS;IACxB,IAAA,0KAAS;yBAAC;YACR,OAAO,OAAO,CAAC;QACjB;;AAEF;GANwB;;QACP,kJAAS;;;KADF","debugId":null}},
-    {"offset": {"line": 37, "column": 0}, "map": {"version":3,"sources":["file:///C:/fullstack-projects/Finance%20tracker/finance_tracker/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":[],"mappings":"AAAA,OAAO,OAAO","ignoreList":[0],"debugId":null}}]
-}

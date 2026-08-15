@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/fullstack-projects/Finance%20tracker/finance_tracker/src/app/components/navbar.module.css"],"sourcesContent":[".header {\r\n    height: 10hw;\r\n    background-color: var(--background);\r\n    display: flex;\r\n    justify-content: space-between;\r\n    align-items: center;\r\n    padding: 0rem 1rem;\r\n}\r\n\r\n.image {\r\n    height: 50px;\r\n    width: 50px;\r\n}\r\n\r\n.navbar {\r\n    display: flex;\r\n    list-style: none;\r\n}\r\n\r\n.li {\r\n    margin: 0rem 1rem;\r\n}"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;AAKA;;;;;AAKA","debugId":null}}]
-}

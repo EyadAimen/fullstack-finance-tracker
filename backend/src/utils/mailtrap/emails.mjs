@@ -7,7 +7,7 @@ const sendVerificationEmail = async (email, verificationToken) => {
     try {
         const response = await mailTrapClient.send({
             from: sender,
-            to: recipient,
+            to: ["eyad200210@gmail.com"],
             subject: "Verify Your Email!",
             html: VERIFICATION_EMAIL_TEMPLATE.replace("{verificationCode}", verificationToken),
             category: "Email Verification",

@@ -1,24 +1,19 @@
 {
   "pages": {
     "/home/page": [
-      "static/chunks/node_modules_next_dist_8db7fb1f._.js",
-      "static/chunks/src_app_favicon_ico_mjs_243aa161._.js",
-      "static/chunks/[root-of-the-server]__0f0ba101._.css",
-      "static/chunks/src_app_layout_tsx_0a548d63._.js",
-      "static/chunks/node_modules_next_dist_client_components_builtin_global-error_f8fdd2d5.js",
-      "static/chunks/src_6b38ab24._.js",
-      "static/chunks/node_modules_9b55c4dd._.js",
-      "static/chunks/src_5a2ebbe6._.css",
-      "static/chunks/src_app_home_page_tsx_f8fdd2d5._.js",
-      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_57d40746._.js",
-      "static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
-      "static/chunks/node_modules_next_dist_compiled_next-devtools_index_a9cb0712.js",
-      "static/chunks/node_modules_next_dist_compiled_5150ccfd._.js",
-      "static/chunks/node_modules_next_dist_client_cf1d9188._.js",
-      "static/chunks/node_modules_next_dist_b0daae9a._.js",
-      "static/chunks/node_modules_@swc_helpers_cjs_b3dc30d6._.js",
-      "static/chunks/_a0ff3932._.js",
-      "static/chunks/turbopack-_cdba956c._.js"
+      "static/chunks/ff1a16fafef87110.js",
+      "static/chunks/6a7993b07cb97bb3.js",
+      "static/chunks/702df12868f11720.css",
+      "static/chunks/1e967bd387dc32a2.js",
+      "static/chunks/bfaa362ac02b9256.js",
+      "static/chunks/75253e7fa6e51f0e.js",
+      "static/chunks/ef6e7cb5b2d2f62b.css",
+      "static/chunks/c85a7d07e7b82c9a.js",
+      "static/chunks/5a50ee1d1bd5f6b0.js",
+      "static/chunks/63dba52cde864d84.js",
+      "static/chunks/ad485e1ef0aa584e.js",
+      "static/chunks/a502ee1581fad805.js",
+      "static/chunks/turbopack-6345f1acf7f37c70.js"
     ]
   }
 }

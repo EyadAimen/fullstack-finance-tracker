@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
-    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///C:/fullstack-projects/Finance%20tracker/finance_tracker/src/app/home/page.tsx"],"sourcesContent":["function Home() {\r\n    return(\r\n        <div>Home page</div>\r\n    );\r\n}\r\n\r\nexport default Home;"],"names":[],"mappings":";;;;;;AAAA,SAAS;IACL,qBACI,8OAAC;kBAAI;;;;;;AAEb;uCAEe","debugId":null}}]
-}

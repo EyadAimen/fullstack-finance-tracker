@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
-    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///C:/fullstack-projects/Finance%20tracker/finance_tracker/src/app/page.tsx"],"sourcesContent":["import Image from \"next/image\";\nimport styles from \"./page.module.css\";\n\nimport Signin from \"./signin/signin\";\n\nexport default function App() {\n\n  return (\n    <Signin />\n  );\n}\n"],"names":[],"mappings":";;;;;;;;;;;;AAKe,SAAS;IAEtB,qBACE,8OAAC;;;;;AAEL","debugId":null}}]
-}
