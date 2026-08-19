@@ -1,0 +1,30 @@
+/* [project]/src/app/upcomingTransactions/page.module.css [app-client] (css) */
+.page-module__qmBExa__heading {
+  justify-content: space-between;
+  margin: 1rem 3rem;
+  display: flex;
+}
+
+.page-module__qmBExa__search, .page-module__qmBExa__transactionsContainer {
+  margin: 1rem 3rem;
+}
+
+.page-module__qmBExa__transactions {
+  border: solid 2px var(--secondary-color);
+  border-bottom: solid 2px var(--secondary-color);
+  border-radius: 6px;
+  width: 100%;
+  padding: 1rem;
+  transition: all .3s;
+}
+
+.page-module__qmBExa__transactions th {
+  border-bottom: 2px solid var(--secondary-color);
+  padding: 1rem;
+}
+
+.page-module__qmBExa__transactions td {
+  padding: .7rem 0;
+}
+
+/*# sourceMappingURL=src_app_upcomingTransactions_page_module_css_bad6b30c._.single.css.map*/

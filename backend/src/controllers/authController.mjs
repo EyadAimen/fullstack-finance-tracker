@@ -1,4 +1,5 @@
 import jwt from "jsonwebtoken";
+import bcrypt from "bcryptjs";
 import generateAccessToken from "../utils/accessToken.mjs";
 import mysqlQuery from "../utils/query.mjs";
 import sendVerificationEmail from "../utils/mailtrap/emails.mjs";
@@ -29,9 +30,10 @@ const signup = async (request, response) => {
     
     try {
         const verificationToken = Math.floor(Math.random() * 1000000).toString().padStart(6, '0');
+        const hashedPassword = await bcrypt.hash(password, 10);
 
         await mysqlQuery(`INSERT INTO User ( username, email, password, goal, currency, verificationToken) VALUES
-            ('${username}', '${email}', '${password}', '${goal}', '${currency}', '${verificationToken}');`);
+            ('${username}', '${email}', '${hashedPassword}', '${goal}', '${currency}', '${verificationToken}');`);
             
             const result = await mysqlQuery(`SELECT id FROM User WHERE email = '${email}'`);
             const user = result[0][0];
@@ -68,11 +70,17 @@ const signup = async (request, response) => {
 const login = async (request, response) => {
     const { email, password } = request.body;
     try {
-        const result = await mysqlQuery(`SELECT id, username, email, goal, currency, isVerified, verificationToken FROM User WHERE email = '${email}' AND password = '${password}'`);
+        const result = await mysqlQuery(`SELECT id, username, email, password, goal, currency, isVerified, verificationToken FROM User WHERE email = '${email}'`);
         const user = result[0][0];
-        
+
         if(!user) return response.status(403).json({ message: "Invalid credentials" });
-        
+
+        const passwordMatches = await bcrypt.compare(password, user.password);
+        if(!passwordMatches) return response.status(403).json({ message: "Invalid credentials" });
+
+        // don't leak the password hash back to the client
+        delete user.password;
+
         const refreshToken = jwt.sign({id: user.id, type: "refresh"}, process.env.REFRESH_TOKEN_SECRET, { expiresIn: "90d" });
         await mysqlQuery(`UPDATE User SET refreshToken = '${refreshToken}' WHERE id = '${user.id}';`);
         response.cookie("refreshToken", refreshToken, { maxAge: 60 * 60 * 24 * 1000 * 30, sameSite: "none", path: '/', secure: true });

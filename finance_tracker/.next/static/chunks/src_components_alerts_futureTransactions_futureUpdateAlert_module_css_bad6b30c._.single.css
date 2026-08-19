@@ -1,0 +1,40 @@
+/* [project]/src/components/alerts/futureTransactions/futureUpdateAlert.module.css [app-client] (css) */
+.futureUpdateAlert-module__j-de2G__overlayContainer {
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  background-color: rgba(0, 0, 0, .3);
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.futureUpdateAlert-module__j-de2G__modalContent {
+  background-color: var(--secondary-color);
+  border-radius: 6px;
+  width: 50vw;
+  padding: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .2);
+}
+
+.futureUpdateAlert-module__j-de2G__margin {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.futureUpdateAlert-module__j-de2G__buttonsPosition {
+  flex-wrap: wrap;
+  justify-content: right;
+  display: flex;
+}
+
+.futureUpdateAlert-module__j-de2G__buttons {
+  width: 180px;
+  margin: .3rem;
+}
+
+/*# sourceMappingURL=src_components_alerts_futureTransactions_futureUpdateAlert_module_css_bad6b30c._.single.css.map*/

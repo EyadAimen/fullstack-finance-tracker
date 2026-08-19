@@ -1,3 +1,4 @@
+import bcrypt from "bcryptjs";
 import mysqlQuery from "../utils/query.mjs";
 
 const getUserData = async (request, response) => {
@@ -14,8 +15,9 @@ const getUserData = async (request, response) => {
 const createNewUser = async (request, response) => {
     const { username, email, password, goal, currency, refreshToken } = request.body;
     try {
+        const hashedPassword = await bcrypt.hash(password, 10);
         await mysqlQuery(`INSERT INTO User ( username, email, password, goal, currency, refreshToken) VALUES
-            ('${username}', '${email}', '${password}', '${goal}', '${currency}', '${refreshToken}')`);
+            ('${username}', '${email}', '${hashedPassword}', '${goal}', '${currency}', '${refreshToken}')`);
         response.status(201).json({ message: "Account created successfully!" });
     } catch (error) {
         return response.status(500).json({ message: "Something went wrong in creating the account, please try again" });
